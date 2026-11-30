@@ -325,6 +325,10 @@ flowchart TB
 
 The wrapper extracts that comment and renders it as a `<figcaption>` (the lightbox picks it up too). `%%` is otherwise a plain mermaid comment, so the title only appears because of this wrapper. Do **not** use mermaid's YAML frontmatter form (`---\ntitle: ...\n---`), it is not rendered on this site.
 
+### Explainer Videos
+
+To turn a blog post or other content into a HAMi-branded narrated video, or into image cards for 小绿书 and LinkedIn, in Chinese and English, use the skill at `.agents/skills/hami-explainer-video/` (start with its `SKILL.md`). Content is built in a separate Remotion project outside this repo (`../hami-videos` by default); only the skill, its scripts and the scene kit template live here. Visual rules come from `BRAND.md` and the mascot guidelines in `static/resources/hami-character-assets/guidelines/`.
+
 ### Custom Changelog Plugin Details
 
 The changelog plugin (`src/plugins/changelog/index.js`) is a customized Docusaurus blog plugin that:
